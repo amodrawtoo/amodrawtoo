@@ -1,6 +1,6 @@
 ### Hi there, I'm Amod Sanjay Rawtoo 
 
-**AI & Machine Learning Student | Python Developer | Drone & Embedded Systems Enthusiast**
+**AI & ML Student | Python Developer | Drone & Embedded Systems Enthusiast**
 
 I am an AI & ML student based in Pune, India, focused on building practical technology solutions that bridge software intelligence with real-world hardware—ranging from Python-based AI/ML applications to ESP32 and drone systems.
 
