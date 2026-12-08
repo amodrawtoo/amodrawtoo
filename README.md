@@ -26,3 +26,4 @@ I am an AI & ML student based in Pune, India, focused on building practical tech
 - [x] Upload my personal portfolio website source code (`HTML/CSS/JS`)
 - [x] Build and publish an end-to-end Python Generative AI study assistant (AI-College-Assistant) with clean documentation
 - [x] Document my ESP32 / Drone hardware-software integration work
+
